@@ -56,7 +56,7 @@ const Portfolio = () => {
                 <img 
                   src={item.imageUrl} 
                   alt={item.title}
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  className={`w-full h-full object-cover ${item.imagePosition || "object-center"} transition-transform duration-700 group-hover:scale-110`}
                 />
                 <div className="absolute inset-0 bg-gradient-to-r from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
               </div>
@@ -131,7 +131,7 @@ const Portfolio = () => {
                       <img 
                         src={selectedItem.imageUrl} 
                         alt={selectedItem.title} 
-                        className="w-full h-full object-cover"
+                        className={`w-full h-full object-cover ${selectedItem.imagePosition || "object-center"}`}
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-white via-white/20 to-transparent" />
                     </div>
@@ -172,7 +172,7 @@ const Portfolio = () => {
                               className="rounded-2xl h-14 px-8 text-base font-bold bg-[#255282] hover:bg-[#1a3a5c] shadow-xl hover:shadow-primary/20 transition-all gap-2"
                             >
                               <a href={selectedItem.externalLink} target="_blank" rel="noopener noreferrer">
-                                연구보고서 자세히 보기
+                                {selectedItem.externalLinkLabel || "연구보고서 자세히 보기"}
                                 <ExternalLink className="w-4 h-4" />
                               </a>
                             </Button>

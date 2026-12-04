@@ -6,11 +6,25 @@ export interface PortfolioItem {
   categories: string[];
   description: string;
   imageUrl: string;
+  imagePosition?: string;
   externalLink?: string;
+  externalLinkLabel?: string;
   isSpecialDetail?: boolean; // 특수 상세 페이지 여부
 }
 
 export const portfolioItems: PortfolioItem[] = [
+  {
+    id: "8",
+    year: "2026",
+    title: "2026 「대한민국 구석구석」 유형별 심층 인터뷰 조사(FGI)",
+    client: "한국관광공사",
+    categories: ["연구용역", "FGI"],
+    description: "한국관광공사가 운영하는 국내여행 대표 플랫폼 「대한민국 구석구석」의 서비스 경쟁력 강화와 이용 활성화를 위해 일반 사용자 및 관광업계를 대상으로 세분화된 유형별 심층 인터뷰 조사(FGI)를 수행했다. AI 전사·요약 및 오디오 팟캐스트 파이프라인을 결합해 신속한 인사이트 리포팅을 구현했다. 본 조사를 통해 「대한민국 구석구석」 웹·앱 UI/UX 개선, 민관 협업 모델 제안 및 향후 AI 서비스·통합플랫폼 추진을 위한 단기·중장기 전략 과제를 도출했다.",
+    imageUrl: "/portfolio-8.png",
+    imagePosition: "object-top",
+    externalLink: "https://korean.visitkorea.or.kr/detail/event_detail.do?cotid=eea75707-1a93-4b24-a9ed-fd20b9e58c9d",
+    externalLinkLabel: "FGI 진행 페이지 보기"
+  },
   {
     id: "7",
     year: "2025",
